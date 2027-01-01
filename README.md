@@ -24,7 +24,7 @@
   <tr>
     <td width="65%" valign="middle">
       <h3>Hi, I'm Noura!</h3>
-      <p>I build games, AI projects and data stories. Here are a few of them:</p>
+      <p>I'm a computer science student, game developer and Tuwaiq Academy alum. I build games, AI projects and data stories. Here are a few of them:</p>
       <p>🥞 <a href="https://github.com/nouraalmedlej/FalppyPancake"><b>Flappy Pancake</b></a>: a cozy 2D Unity game you can <a href="https://noura-almedlej.itch.io/flappy-pancake">play in your browser</a></p>
       <p>🧾 <a href="https://github.com/nouraalmedlej/TaxFree-Language"><b>TaxFree</b></a>: a small programming language for financial calculations, built with a team</p>
       <p>🎮 <a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>3-Pieces Tic-Tac-Toe</b></a>: a game AI using Alpha-Beta and Monte Carlo Tree Search, built with a teammate</p>
@@ -49,7 +49,7 @@
   <tr>
     <td width="33%" align="center"><a href="https://noura-almedlej.itch.io/truth-or-shadow"><img src="https://img.itch.zone/aW1nLzIzMDkyNzIzLnBuZw==/315x250%23c/LgRCal.png" width="100%" alt="Truth Or Shadow" /><br /><b>Truth Or Shadow</b></a></td>
     <td width="33%" align="center"><a href="https://noura-almedlej.itch.io/party-snow-rush"><img src="https://img.itch.zone/aW1nLzIzMTc4NTA4LnBuZw==/315x250%23c/3CKRsA.png" width="100%" alt="Party Snow Rush" /><br /><b>Party Snow Rush</b></a></td>
-    <td width="33%" align="center"><a href="https://g-hasen.itch.io/nazzel-rasek"><img src="https://img.itch.zone/aW1nLzIzMjI3NDI5LnBuZw==/315x250%23c/%2FwPblW.png" width="100%" alt="Nazzel Rasek" /><br /><b>Nazzel Rasek</b></a><br />Team work</td>
+    <td width="33%" align="center"><a href="https://g-hasen.itch.io/nazzel-rasek"><img src="https://img.itch.zone/aW1nLzIzMjI3NDI5LnBuZw==/315x250%23c/%2FwPblW.png" width="100%" alt="Nazzel Rasek" /><br /><b>Nazzel Rasek</b></a><br />Team work, 🏆 1st place at a Tuwaiq Academy game jam</td>
   </tr>
 </table>
 
@@ -82,7 +82,7 @@
   </tr>
   <tr>
     <td align="center"><a href="https://mahammed.itch.io/sticky-sky"><b>Sticky Sky</b></a></td>
-    <td>A 3D platforming adventure made in Unity: find the hidden gears across islands in the sky</td>
+    <td>A 3D platforming adventure made in Unity: collect the scattered gears and save the floating candy islands</td>
     <td align="center">Team work</td>
   </tr>
 </table>
@@ -139,7 +139,7 @@
 
 <h2>💌 Let's Connect</h2>
 
-<a href="https://www.linkedin.com/in/noura-almedlej-014047296"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/noura-almedlej"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br />
 <br />
