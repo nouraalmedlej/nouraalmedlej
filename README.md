@@ -17,26 +17,24 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><img src="art/project-tictactoe.svg" width="100%" alt="Adversarial Search AI" /></a></td>
-    <td width="55%"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>Adversarial Search AI</b></a><br />Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.</td>
-  </tr>
-  <tr>
-    <td width="45%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><img src="art/project-smart-application.svg" width="100%" alt="Smart Application" /></a></td>
+    <td width="45%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><img src="art/smart-application.jpg" width="100%" alt="Readiness report in Smart Application" /></a></td>
     <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Reads a resume or a few answers, scores readiness for 96 jobs, and shows the skills to develop, the starting salary and official 2026 Saudi wage averages, in Arabic and English. Team project, SDAIA Academy. <a href="https://nouraalmedlej.github.io/Smart-Application/">Try it</a></td>
   </tr>
   <tr>
-    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><img src="art/project-taxfree.svg" width="100%" alt="TaxFree" /></a></td>
-    <td width="55%"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><b>TaxFree</b></a><br />Domain-specific language and interpreter for tax, zakat and loan calculations. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><img src="art/project-tictactoe.svg" width="100%" alt="Adversarial Search AI" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>Adversarial Search AI</b></a><br />Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.</td>
   </tr>
   <tr>
     <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><img src="https://raw.githubusercontent.com/nouraalmedlej/sleep-health-dashboard/main/dashboard.png" width="100%" alt="Sleep Health Analysis" /></a></td>
     <td width="55%"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><b>Sleep Health Analysis</b></a><br />Python analysis and interactive dashboard linking stress and lifestyle to sleep quality across 374 people.</td>
   </tr>
   <tr>
-    <td width="45%" align="center"><a href="https://github.com/Danyah222222/SharedRide-web"><img src="https://raw.githubusercontent.com/Danyah222222/SharedRide-web/main/images/screenshot2.png" width="100%" alt="Shared Ride" /></a></td>
-    <td width="55%"><a href="https://github.com/Danyah222222/SharedRide-web"><b>Shared Ride</b></a><br />Website that helps students get around campus quickly and safely. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><img src="art/project-taxfree.svg" width="100%" alt="TaxFree" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><b>TaxFree</b></a><br />Domain-specific language and interpreter for tax, zakat and loan calculations. Team project.</td>
   </tr>
 </table>
+
+<p>Also: <a href="https://github.com/Danyah222222/SharedRide-web">Shared Ride</a>, a website that helps students get around campus. Team project.</p>
 
 <img src="art/sakura-divider.svg" width="70%" alt="" />
 
@@ -53,7 +51,7 @@
   </tr>
 </table>
 
-<p>See all my games on <a href="https://noura-almedlej.itch.io/">itch.io</a></p>
+<p>More games on <a href="https://noura-almedlej.itch.io/">itch.io</a> and <a href="https://github.com/nouraalmedlej?tab=repositories&amp;language=c%23">GitHub</a></p>
 
 <img src="art/sakura-divider.svg" width="70%" alt="" />
 
