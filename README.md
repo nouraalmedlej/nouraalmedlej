@@ -38,6 +38,25 @@
 
 <br />
 
+<h2>🎮 My Games</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="33%" align="center"><a href="https://noura-almedlej.itch.io/flappy-pancake"><img src="https://img.itch.zone/aW1nLzMzMzA5MTIwLnBuZw==/315x250%23c/IMy9hJ.png" width="100%" alt="Flappy Pancake" /><br /><b>Flappy Pancake</b></a></td>
+    <td width="33%" align="center"><a href="https://nohaalenzi.itch.io/forgotten-steps"><img src="https://img.itch.zone/aW1nLzIzNTIxNzM3LnBuZw==/315x250%23c/xRgGbZ.png" width="100%" alt="Forgotten Steps" /><br /><b>Forgotten Steps</b></a><br />Team work</td>
+    <td width="33%" align="center"><a href="https://mahammed.itch.io/sticky-sky"><img src="https://img.itch.zone/aW1nLzIyODg1ODk3LnBuZw==/315x250%23c/rcjzbz.png" width="100%" alt="Sticky Sky" /><br /><b>Sticky Sky</b></a><br />Team work</td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="https://noura-almedlej.itch.io/truth-or-shadow"><img src="https://img.itch.zone/aW1nLzIzMDkyNzIzLnBuZw==/315x250%23c/LgRCal.png" width="100%" alt="Truth Or Shadow" /><br /><b>Truth Or Shadow</b></a></td>
+    <td width="33%" align="center"><a href="https://noura-almedlej.itch.io/party-snow-rush"><img src="https://img.itch.zone/aW1nLzIzMTc4NTA4LnBuZw==/315x250%23c/3CKRsA.png" width="100%" alt="Party Snow Rush" /><br /><b>Party Snow Rush</b></a></td>
+    <td width="33%" align="center"><a href="https://g-hasen.itch.io/nazzel-rasek"><img src="https://img.itch.zone/aW1nLzIzMjI3NDI5LnBuZw==/315x250%23c/%2FwPblW.png" width="100%" alt="Nazzel Rasek" /><br /><b>Nazzel Rasek</b></a><br />Team work</td>
+  </tr>
+</table>
+
+<p>See them all on <a href="https://noura-almedlej.itch.io/">itch.io</a></p>
+
+<br />
+
 <h2>🤝 Contributions</h2>
 
 <table align="center" width="100%">
@@ -49,11 +68,11 @@
   <tr>
     <td align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a></td>
     <td>A machine learning project that predicts job readiness from skills and experience, and explains its predictions</td>
-    <td align="center">Contributor</td>
+    <td align="center">Team work</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/laboratoryMine/Forgotten-Steps"><b>Forgotten Steps</b></a></td>
-    <td>A game made in Unity with a team</td>
+    <td>A puzzle adventure made in Unity: two siblings escape a haunted castle before a flood</td>
     <td align="center">Levels, enemies and UI</td>
   </tr>
   <tr>
@@ -62,9 +81,9 @@
     <td align="center">Testing</td>
   </tr>
   <tr>
-    <td align="center"><b>Team Project</b></td>
-    <td>A team project in a private repository</td>
-    <td align="center">Contributor</td>
+    <td align="center"><a href="https://mahammed.itch.io/sticky-sky"><b>Sticky Sky</b></a></td>
+    <td>A 3D platforming adventure made in Unity: find the hidden gears across islands in the sky</td>
+    <td align="center">Team work</td>
   </tr>
 </table>
 
