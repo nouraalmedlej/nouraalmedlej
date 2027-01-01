@@ -1,8 +1,8 @@
 # Noura Almedlej
 
-**AI and Game Development | Computer Science, Imam Mohammad Ibn Saud Islamic University | Tuwaiq Academy Alumni**
+**Computer Science Student | AI Engineering | Game Developer | Tuwaiq Academy Alumni**
 
-I build applied AI systems and interactive software, with a focus on measurable results and clear, explainable output.
+I build applied AI systems with a focus on measurable results and clear, explainable output.
 
 [LinkedIn](https://www.linkedin.com/in/noura-almedlej)
 
