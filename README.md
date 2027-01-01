@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/sakura-dark.svg" />
-  <img src="art/sakura-light.svg" width="100%" alt="Noura Almedlej, AI Engineering" />
+  <img src="art/sakura-light.svg" width="100%" alt="Noura Almedlej, AI Engineering, Game Development" />
 </picture>
 
 <a href="https://github.com/nouraalmedlej"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=900&color=FF69B4&center=true&vCenter=true&width=600&height=50&lines=Computer+Science+Student;AI+Engineering;Game+Developer;Tuwaiq+Academy+Alumni" alt="Computer Science Student, AI Engineering, Game Developer, Tuwaiq Academy Alumni" /></a>
@@ -19,24 +19,24 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="30%" align="center"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>Adversarial Search AI</b></a></td>
-    <td width="70%">Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><img src="art/project-tictactoe.svg" width="100%" alt="Adversarial Search AI" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>Adversarial Search AI</b></a><br />Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.</td>
   </tr>
   <tr>
-    <td width="30%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a></td>
-    <td width="70%">Machine learning system that predicts job readiness and explains each prediction, in English and Arabic. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><img src="art/project-smart-application.svg" width="100%" alt="Smart Application" /></a></td>
+    <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Scores how ready someone is for a job and explains each result, in English and Arabic. Machine Learning Fundamentals team project.</td>
   </tr>
   <tr>
-    <td width="30%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><b>TaxFree</b></a></td>
-    <td width="70%">Domain-specific language and interpreter for tax, zakat and loan calculations. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><img src="art/project-taxfree.svg" width="100%" alt="TaxFree" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><b>TaxFree</b></a><br />Domain-specific language and interpreter for tax, zakat and loan calculations. Team project.</td>
   </tr>
   <tr>
-    <td width="30%" align="center"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><b>Sleep Health Analysis</b></a></td>
-    <td width="70%">Python analysis and interactive dashboard linking stress and lifestyle to sleep quality across 374 people.</td>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><img src="https://raw.githubusercontent.com/nouraalmedlej/sleep-health-dashboard/main/dashboard.png" width="100%" alt="Sleep Health Analysis" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><b>Sleep Health Analysis</b></a><br />Python analysis and interactive dashboard linking stress and lifestyle to sleep quality across 374 people.</td>
   </tr>
   <tr>
-    <td width="30%" align="center"><a href="https://github.com/Danyah222222/SharedRide-web"><b>Shared Ride</b></a></td>
-    <td width="70%">Website that helps students get around campus quickly and safely. Team project.</td>
+    <td width="45%" align="center"><a href="https://github.com/Danyah222222/SharedRide-web"><img src="https://raw.githubusercontent.com/Danyah222222/SharedRide-web/main/images/screenshot2.png" width="100%" alt="Shared Ride" /></a></td>
+    <td width="55%"><a href="https://github.com/Danyah222222/SharedRide-web"><b>Shared Ride</b></a><br />Website that helps students get around campus quickly and safely. Team project.</td>
   </tr>
 </table>
 
@@ -55,6 +55,8 @@
   </tr>
 </table>
 
+<p>See all my games on <a href="https://noura-almedlej.itch.io/">itch.io</a></p>
+
 <img src="art/sakura-divider.svg" width="70%" alt="" />
 
 <h2>🌸 Technical Skills</h2>
@@ -71,6 +73,9 @@
 <img src="https://img.shields.io/badge/Pandas-EF93C4?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/Plotly-EF93C4?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
 <img src="https://img.shields.io/badge/Jupyter-EF93C4?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/NumPy-EF93C4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Search_Algorithms-EF93C4?style=for-the-badge" alt="Search Algorithms" />
+<img src="https://img.shields.io/badge/Unit_Testing-EF93C4?style=for-the-badge" alt="Unit Testing" />
 
 <img src="art/sakura-divider.svg" width="70%" alt="" />
 
@@ -110,6 +115,7 @@
 <h2>🌸 Let's Connect</h2>
 
 <a href="https://www.linkedin.com/in/noura-almedlej"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://noura-almedlej.itch.io/"><img src="https://img.shields.io/badge/itch.io-FF69B4?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
 
 <br />
 <br />
