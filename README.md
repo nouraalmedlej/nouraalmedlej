@@ -1,25 +1,39 @@
 # Noura Almedlej
 
-**AI Engineering | Computer Science, Imam Mohammad Ibn Saud Islamic University**
+**AI and Game Development | Computer Science, Imam Mohammad Ibn Saud Islamic University | Tuwaiq Academy Alumni**
 
-I design and build applied AI systems in Python, with a focus on measurable results and clear, explainable output.
+I build applied AI systems and interactive software, with a focus on measurable results and clear, explainable output.
 
 [LinkedIn](https://www.linkedin.com/in/noura-almedlej)
 
 ## Selected work
 
 **[Adversarial Search AI](https://github.com/nouraalmedlej/3-pieces-tic-tac-toe)**<br>
-Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team of 2.
+Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.
 
 **[Smart Application](https://github.com/mahax9202-droid/Smart-Application)**<br>
 Machine learning system that predicts job readiness and explains each prediction, in English and Arabic. Team project.
 
 **[TaxFree](https://github.com/nouraalmedlej/TaxFree-Language)**<br>
-Domain-specific language and interpreter for tax, zakat and loan calculations. Responsible for the symbol table, scope management, testing and integration. Team of 3.
+Domain-specific language and interpreter for tax, zakat and loan calculations. Team project.
 
 **[Sleep Health Analysis](https://github.com/nouraalmedlej/sleep-health-dashboard)**<br>
 Python analysis and interactive dashboard linking stress and lifestyle to sleep quality across 374 people.
 
+## Games
+
+**[Forgotten Steps](https://github.com/laboratoryMine/Forgotten-Steps)**<br>
+Puzzle adventure about two siblings in a haunted castle. Team project.
+
+**[Sticky Sky](https://mahammed.itch.io/sticky-sky)**<br>
+3D platformer set across floating candy islands. Team project.
+
+**[Nazzel Rasek](https://g-hasen.itch.io/nazzel-rasek)**<br>
+1st place, Tuwaiq Academy Saudi National Day Game Jam. Team project.
+
+**[Flappy Pancake](https://noura-almedlej.itch.io/flappy-pancake)**<br>
+2D arcade game, playable in the browser.
+
 ## Technical skills
 
-Python, machine learning, search algorithms, pandas, Plotly, unit testing, Git
+Python, C#, machine learning, search algorithms, pandas, Plotly, Unity, unit testing, Git
