@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td width="45%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><img src="art/project-smart-application.svg" width="100%" alt="Smart Application" /></a></td>
-    <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Scores how ready someone is for a job and explains each result, in English and Arabic. Machine Learning Fundamentals team project.</td>
+    <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Estimates how well a resume fits a job and explains why, in English and Arabic. Right 66% of the time on unseen data, against 50% for guessing. Team project, SDAIA Academy.</td>
   </tr>
   <tr>
     <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><img src="art/project-taxfree.svg" width="100%" alt="TaxFree" /></a></td>
