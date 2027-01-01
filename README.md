@@ -1,4 +1,7 @@
-# Noura Almedlej
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
+  <img alt="Noura Almedlej, AI Engineering" src="art/header-light.png">
+</picture>
 
 **Computer Science Student | AI Engineering | Game Developer | Tuwaiq Academy Alumni**
 
