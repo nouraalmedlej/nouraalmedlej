@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td width="45%" align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><img src="art/project-smart-application.svg" width="100%" alt="Smart Application" /></a></td>
-    <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Reads a resume or a few answers, scores readiness for 96 jobs, and shows Saudi salaries and the skills to develop, in Arabic and English. Team project, SDAIA Academy. <a href="https://nouraalmedlej.github.io/Smart-Application/">Try it</a></td>
+    <td width="55%"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a><br />Reads a resume or a few answers, scores readiness for 96 jobs, and shows the skills to develop, the starting salary and official 2026 Saudi wage averages, in Arabic and English. Team project, SDAIA Academy. <a href="https://nouraalmedlej.github.io/Smart-Application/">Try it</a></td>
   </tr>
   <tr>
     <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/TaxFree-Language"><img src="art/project-taxfree.svg" width="100%" alt="TaxFree" /></a></td>
