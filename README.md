@@ -9,8 +9,6 @@
 
 <p>I build applied AI systems with a focus on measurable results and clear, explainable output.</p>
 
-<a href="https://github.com/nouraalmedlej?tab=followers"><img src="https://img.shields.io/github/followers/nouraalmedlej?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=EF93C4&color=FF69B4" alt="GitHub followers" /></a>
-<a href="https://github.com/nouraalmedlej?tab=repositories"><img src="https://img.shields.io/github/stars/nouraalmedlej?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=EF93C4&color=FF69B4&affiliations=OWNER" alt="GitHub stars" /></a>
 <a href="https://github.com/nouraalmedlej"><img src="https://komarev.com/ghpvc/?username=nouraalmedlej&style=for-the-badge&label=Profile+Views&color=FF69B4" alt="Profile views" /></a>
 
 <img src="art/sakura-divider.svg" width="70%" alt="" />
