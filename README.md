@@ -38,6 +38,38 @@
 
 <br />
 
+<h2>🤝 Contributions</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <th width="30%">Project</th>
+    <th width="45%">About</th>
+    <th width="25%">My part</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/mahax9202-droid/Smart-Application"><b>Smart Application</b></a></td>
+    <td>A machine learning project that predicts job readiness from skills and experience, and explains its predictions</td>
+    <td align="center">Contributor</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/laboratoryMine/Forgotten-Steps"><b>Forgotten Steps</b></a></td>
+    <td>A game made in Unity with a team</td>
+    <td align="center">Levels, enemies and UI</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Danyah222222/SharedRide-web"><b>Shared Ride</b></a></td>
+    <td>A website that helps students get around campus quickly and safely, built by a team of 7</td>
+    <td align="center">Testing</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Team Project</b></td>
+    <td>A team project in a private repository</td>
+    <td align="center">Contributor</td>
+  </tr>
+</table>
+
+<br />
+
 <h2>🎀 Tech Stack</h2>
 
 <picture>
