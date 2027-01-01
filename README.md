@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2B0F1E,50:8E2F62,100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=F8BBD0&fontSize=46&fontAlignY=38&desc=Games%20%E2%80%A2%20AI%20%E2%80%A2%20Data&descSize=18&descAlignY=58&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=FFFFFF&fontSize=46&fontAlignY=38&desc=Games%20%E2%80%A2%20AI%20%E2%80%A2%20Data&descSize=18&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2B0F1E%2C50:8E2F62%2C100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=F8BBD0&fontSize=46&fontAlignY=38&desc=Games%20%E2%80%A2%20AI%20%E2%80%A2%20Data&descSize=18&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0%2C50:EF93C4%2C100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=FFFFFF&fontSize=46&fontAlignY=38&desc=Games%20%E2%80%A2%20AI%20%E2%80%A2%20Data&descSize=18&descAlignY=58&animation=fadeIn" />
   <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=Welcome%20to%20my%20profile&fontColor=FFFFFF&fontSize=46&fontAlignY=38&desc=Games%20%E2%80%A2%20AI%20%E2%80%A2%20Data&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Welcome to my profile" />
 </picture>
 
@@ -41,8 +41,8 @@
 <h2>🎀 Tech Stack</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cs,unity,git,github&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cs,unity,git,github&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ccs%2Cunity%2Cgit%2Cgithub&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ccs%2Cunity%2Cgit%2Cgithub&theme=light" />
   <img src="https://skillicons.dev/icons?i=python,cs,unity,git,github&theme=light" alt="Python, C#, Unity, Git and GitHub" />
 </picture>
 
