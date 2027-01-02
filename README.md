@@ -25,6 +25,10 @@
     <td width="55%"><a href="https://github.com/nouraalmedlej/3-pieces-tic-tac-toe"><b>Adversarial Search AI</b></a><br />Alpha-Beta search benchmarked against Monte Carlo Tree Search over 760+ games. Move ordering cut the nodes searched by about 80%. Team project.</td>
   </tr>
   <tr>
+    <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/CyberGuard"><img src="art/cyberguard.jpg" width="100%" alt="CyberGuard app screens" /></a></td>
+    <td width="55%"><a href="https://github.com/nouraalmedlej/CyberGuard"><b>CyberGuard</b></a><br />Prototype of an app that teaches people to spot online scams, with AI hints they can accept, change or ignore. Tested with 34 people. Team project.</td>
+  </tr>
+  <tr>
     <td width="45%" align="center"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><img src="https://raw.githubusercontent.com/nouraalmedlej/sleep-health-dashboard/main/dashboard.png" width="100%" alt="Sleep Health Analysis" /></a></td>
     <td width="55%"><a href="https://github.com/nouraalmedlej/sleep-health-dashboard"><b>Sleep Health Analysis</b></a><br />Python analysis and interactive dashboard linking stress and lifestyle to sleep quality across 374 people.</td>
   </tr>
